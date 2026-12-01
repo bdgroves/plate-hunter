@@ -3,116 +3,116 @@
  "url": "https://www.mass.gov/info-details/veteran-status-licenses-and-specialty-plates",
  "complete": true,
  "pictures": {
-  "/files/styles/565x/public/2025-02/StandardID-0921-VETERAN_0.png": {
-   "src": "https://www.mass.gov/files/styles/565x/public/2025-02/StandardID-0921-VETERAN_0.png?itok=g7T9-4Vz",
-   "alt": "MA Veteran Drivers License Example",
-   "verdict": "rejected"
+  "/files/styles/565x/public/2026-11/MA_D700_PR_Adult_DL_Front_RealID.jpg": {
+   "src": "https://www.mass.gov/files/styles/565x/public/2026-11/MA_D700_PR_Adult_DL_Front_RealID.jpg?itok=7PzjOIr0",
+   "alt": "New License Design with Veteran symbol",
+   "verdict": "pending:MA-design-with-veteran-symbol"
   },
   "/files/styles/embedded_full_width/public/bronze_star1.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_full_width/public/bronze_star1.jpg?itok=oSHXNf36",
+   "src": "https://www.mass.gov/files/styles/embedded_full_width/public/bronze_star1.jpg?itok=jru9xsCl",
    "alt": "bronze star plate",
    "verdict": "rejected"
   },
   "/files/styles/embedded_full_width/public/silver_star_1.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_full_width/public/silver_star_1.jpg?itok=s6c_4HAE",
+   "src": "https://www.mass.gov/files/styles/embedded_full_width/public/silver_star_1.jpg?itok=9wStQF_h",
    "alt": "silver star plate",
    "verdict": "rejected"
   },
   "/files/styles/embedded_half_width/public/bronze_star.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/bronze_star.jpg?itok=kchf9OYc",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/bronze_star.jpg?itok=u2w-Mqqz",
    "alt": "bronze star motorcycle plate",
    "verdict": "not-for-cars"
   },
   "/files/styles/embedded_half_width/public/disabledvet-1.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/disabledvet-1.jpg?itok=C-OxO6hr",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/disabledvet-1.jpg?itok=NEKrENo9",
    "alt": "disabled veteran plate",
    "verdict": "rejected"
   },
   "/files/styles/embedded_half_width/public/ex_pow_0.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/ex_pow_0.jpg?itok=tUWEAD9k",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/ex_pow_0.jpg?itok=VBiLMeE1",
    "alt": "ex-prisoner of war motorcycle plate",
    "verdict": "not-for-cars"
   },
   "/files/styles/embedded_half_width/public/expow_0.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/expow_0.jpg?itok=dZRi5EyB",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/expow_0.jpg?itok=lESa4FC3",
    "alt": "Ex POW plate",
    "verdict": "plate:ex-pow"
   },
   "/files/styles/embedded_half_width/public/flying.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/flying.jpg?itok=WWzKtgpL",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/flying.jpg?itok=FCapp-dJ",
    "alt": "distinguished flying cross plate",
    "verdict": "plate:distinguished-flying-cross"
   },
   "/files/styles/embedded_half_width/public/goldstar.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/goldstar.jpg?itok=lT92VI6f",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/goldstar.jpg?itok=_-yFD9S7",
    "alt": "gold star family plate",
    "verdict": "plate:gold-star-family"
   },
   "/files/styles/embedded_half_width/public/guard_0.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/guard_0.jpg?itok=ra7lyDkv",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/guard_0.jpg?itok=3kSi4bM6",
    "alt": "National Guard plate",
    "verdict": "plate:national-guard"
   },
   "/files/styles/embedded_half_width/public/honor_0.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/honor_0.jpg?itok=C1erAupG",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/honor_0.jpg?itok=xd9ulWwy",
    "alt": "Medal of Honor plate",
    "verdict": "plate:congressional-medal-of-honor"
   },
   "/files/styles/embedded_half_width/public/images/2021-12/pheart_2021.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/images/2021-12/pheart_2021.jpg?itok=UC_YV0Ri",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/images/2021-12/pheart_2021.jpg?itok=mrKdPZpd",
    "alt": "purple heart plate",
    "verdict": "plate:purple-heart"
   },
   "/files/styles/embedded_half_width/public/images/2025-02/medal_of_liberty.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/images/2025-02/medal_of_liberty.jpg?itok=6jkkk1Zm",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/images/2025-02/medal_of_liberty.jpg?itok=yesr_ZUD",
    "alt": "Medal of Liberty License Plate",
    "verdict": "plate:medal-of-liberty"
   },
   "/files/styles/embedded_half_width/public/motorcycle_df_0.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/motorcycle_df_0.jpg?itok=bJCiXVnU",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/motorcycle_df_0.jpg?itok=hIsNYG3S",
    "alt": "distinguished flying cross motorcycle plate",
    "verdict": "not-for-cars"
   },
   "/files/styles/embedded_half_width/public/motorcycle_legion_of_valor.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/motorcycle_legion_of_valor.jpg?itok=bg0gEvLj",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/motorcycle_legion_of_valor.jpg?itok=OSVmUeCq",
    "alt": "legion of valor motorcycle plate",
    "verdict": "not-for-cars"
   },
   "/files/styles/embedded_half_width/public/motorcycle_mh_new.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/motorcycle_mh_new.jpg?itok=NTehYvzJ",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/motorcycle_mh_new.jpg?itok=Gpo7bVDS",
    "alt": "congressional medal of honor motorcycle plate",
    "verdict": "not-for-cars"
   },
   "/files/styles/embedded_half_width/public/motorcycle_ph_new.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/motorcycle_ph_new.jpg?itok=FJkyOQTb",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/motorcycle_ph_new.jpg?itok=wLtLOOhn",
    "alt": "purple heart motorcycle plate",
    "verdict": "not-for-cars"
   },
   "/files/styles/embedded_half_width/public/pearl_harbor-1.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/pearl_harbor-1.jpg?itok=0OEbyQc8",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/pearl_harbor-1.jpg?itok=QfN6qPSN",
    "alt": "pearl harbor survivor motorcycle plate",
    "verdict": "not-for-cars"
   },
   "/files/styles/embedded_half_width/public/pharbor_0.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/pharbor_0.jpg?itok=ZM7s3VNh",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/pharbor_0.jpg?itok=0Iioffd9",
    "alt": "pearl harbor survivor plate",
    "verdict": "plate:pearl-harbor-survivor"
   },
   "/files/styles/embedded_half_width/public/silver_star.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/silver_star.jpg?itok=3x96Rv9g",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/silver_star.jpg?itok=5_aU75M9",
    "alt": "silver star motorcycle plate",
    "verdict": "not-for-cars"
   },
   "/files/styles/embedded_half_width/public/valor_0.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/valor_0.jpg?itok=kFdMnT9L",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/valor_0.jpg?itok=6zj54OAx",
    "alt": "Legion of Valor plate",
    "verdict": "plate:legion-of-valor"
   },
   "/files/styles/embedded_half_width/public/veteran.jpg": {
-   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/veteran.jpg?itok=BLymbj9T",
+   "src": "https://www.mass.gov/files/styles/embedded_half_width/public/veteran.jpg?itok=f3fm1A-t",
    "alt": "veteran plate",
    "verdict": "plate:veterans"
   }
  },
- "checked": "2026-10-26"
+ "checked": "2026-12-01"
 }

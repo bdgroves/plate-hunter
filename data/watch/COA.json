@@ -13,10 +13,10 @@
    "alt": "Coahuila Radio",
    "verdict": "pending:COA-coahuila-radio"
   },
-  "/archivos/avisos/informe2026_web_uploaded.png": {
-   "src": "https://coahuila.gob.mx/archivos/avisos/informe2026_web_uploaded.png",
+  "/archivos/avisos/informe2026-veda_uploaded.png": {
+   "src": "https://coahuila.gob.mx/archivos/avisos/informe2026-veda_uploaded.png",
    "alt": "",
-   "verdict": "pending:COA-transparencia-x"
+   "verdict": "pending:COA-transparencia-x-x"
   },
   "/archivos/avisos/transparencia-veda_uploaded.jpg": {
    "src": "https://coahuila.gob.mx/archivos/avisos/transparencia-veda_uploaded.jpg",
@@ -28,15 +28,15 @@
    "alt": "10 mil mdp de inversión y mil 500 empleos de Yokohama en Coahuila: Manolo",
    "verdict": "pending:COA-econom-a-x-x"
   },
-  "/archivos/imagenes/2/6/079e8e8b-cf8e-4214-a9e2-244d1e8fb1a1_uploaded_v1_4.jpg": {
-   "src": "https://coahuila.gob.mx/archivos/imagenes/2/6/079e8e8b-cf8e-4214-a9e2-244d1e8fb1a1_uploaded_v1_4.jpg",
-   "alt": "Con el DIF Coahuila, más de 100 niñas y niños han recibido cirugías para corrección de labio y paladar hendido",
-   "verdict": "pending:COA-gobierno-x-x-x"
-  },
   "/archivos/imagenes/3/7/004_BUEN_FIN_CON_SALDO_BLANCO_EN_COAHUILA_uploaded_v1_4.jpg": {
    "src": "https://coahuila.gob.mx/archivos/imagenes/3/7/004_BUEN_FIN_CON_SALDO_BLANCO_EN_COAHUILA_uploaded_v1_4.jpg",
    "alt": "Buen Fin con saldo blanco en Coahuila",
    "verdict": "pending:COA-buen-fin-con-saldo-blanco-en-coahuila"
+  },
+  "/archivos/imagenes/4/6/009_PRENDEN_LA_NAVIDAD_EN_COAHUILA_CON_VILLAMAGIA_uploaded_v1_4.jpg": {
+   "src": "https://coahuila.gob.mx/archivos/imagenes/4/6/009_PRENDEN_LA_NAVIDAD_EN_COAHUILA_CON_VILLAMAGIA_uploaded_v1_4.jpg",
+   "alt": "Prenden la Navidad en Coahuila con Villamagia",
+   "verdict": "pending:COA-prenden-la-navidad-en-coahuila-con-villa"
   },
   "/archivos/imagenes/5/2/006_COAHUILA_EL_ESTADO_DONDE_LAS_EMPRESAS_SE_SIENTEN_MAYS_SEGURAS_EN_EL_PAIYS_uploaded_v1_4.jpg": {
    "src": "https://coahuila.gob.mx/archivos/imagenes/5/2/006_COAHUILA_EL_ESTADO_DONDE_LAS_EMPRESAS_SE_SIENTEN_MAYS_SEGURAS_EN_EL_PAIYS_uploaded_v1_4.jpg",
@@ -53,11 +53,6 @@
    "alt": "DIF Coahuila fortalece la prevención y atención del cáncer de mama",
    "verdict": "pending:COA-asistencia-social"
   },
-  "/archivos/imagenes/7/2/IMG-20261123-WA0013_uploaded_v1_4.jpg": {
-   "src": "https://coahuila.gob.mx/archivos/imagenes/7/2/IMG-20261123-WA0013_uploaded_v1_4.jpg",
-   "alt": "Prevén descenso de temperaturas, lluvias y rachas de viento en Coahuila",
-   "verdict": "pending:COA-gobierno-x-x"
-  },
   "/archivos/imagenes/8/7/005_DETONA_MANOLO_ENTREGA_DE_1150_ESCRITURAS_EN_TODAS_LAS_REGIONES_uploaded_v1_4.jpg": {
    "src": "https://coahuila.gob.mx/archivos/imagenes/8/7/005_DETONA_MANOLO_ENTREGA_DE_1150_ESCRITURAS_EN_TODAS_LAS_REGIONES_uploaded_v1_4.jpg",
    "alt": "Detona Manolo entrega de 1150 escrituras en todas las regiones",
@@ -67,7 +62,17 @@
    "src": "https://coahuila.gob.mx/archivos/imagenes/9/3/001_DETONAN_MIL_200_NUEVOS_EMPLEOS_PARA_LA_LAGUNA_uploaded_v1_4.jpg",
    "alt": "Detonan mil 200 nuevos empleos para La Laguna",
    "verdict": "pending:COA-econom-a-x-x-x"
+  },
+  "/archivos/imagenes/9/9/IMG-20261129-WA0002_uploaded_v1_4.jpg": {
+   "src": "https://coahuila.gob.mx/archivos/imagenes/9/9/IMG-20261129-WA0002_uploaded_v1_4.jpg",
+   "alt": "Frente frío número 9 provocará vientos fuertes y descenso de temperatura en Coahuila",
+   "verdict": "pending:COA-gobierno-x-x-x-x"
+  },
+  "/images/vm2026.png": {
+   "src": "https://coahuila.gob.mx/images/vm2026.png",
+   "alt": "Sitio Oficial del Gobierno de Coahuila",
+   "verdict": "not-a-plate"
   }
  },
- "checked": "2026-11-26"
+ "checked": "2026-12-01"
 }
