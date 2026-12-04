@@ -23,15 +23,10 @@
    "alt": "",
    "verdict": "not-a-plate"
   },
-  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/IMG_3019.jpeg": {
-   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/IMG_3019.jpeg?itok=hUmLosOK",
+  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/146517.jpg": {
+   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/146517.jpg?itok=yn2u0RZC",
    "alt": "",
-   "verdict": "pending:CHH-img-3019"
-  },
-  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-06%20at%202.35.20%20PM%20%281%29.jpeg": {
-   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-06%20at%202.35.20%20PM%20%281%29.jpeg?itok=2ye2jA9d",
-   "alt": "",
-   "verdict": "pending:CHH-whatsapp-2026-10-06-at-2-35-20-pm-281-29"
+   "verdict": "pending:CHH-new-plate-2026-12-04"
   },
   "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-08%20at%202.40.39%20PM.jpeg": {
    "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-08%20at%202.40.39%20PM.jpeg?itok=1j2I9w3Y",
@@ -43,10 +38,15 @@
    "alt": "",
    "verdict": "pending:CHH-whatsapp-2026-10-13-at-14-17-53"
   },
-  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/d1407f68-f851-47b6-b451-f65db52e4d72.jpg": {
-   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/d1407f68-f851-47b6-b451-f65db52e4d72.jpg?itok=Jr5rEIQR",
+  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-15%20at%208.19.27%20AM.jpeg": {
+   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-15%20at%208.19.27%20AM.jpeg?itok=rVEYD9QJ",
    "alt": "",
-   "verdict": "pending:CHH-new-plate-2026-12-01"
+   "verdict": "pending:CHH-whatsapp-2026-10-15-at-8-19-27-am"
+  },
+  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-16%20at%2011.10.14%281%29.jpeg": {
+   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-16%20at%2011.10.14%281%29.jpeg?itok=8Vw3NQJd",
+   "alt": "",
+   "verdict": "pending:CHH-whatsapp-2026-10-16-at-11-10-14-281-29"
   },
   "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/upch-dron%20%286%29.jpg": {
    "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/upch-dron%20%286%29.jpg?itok=5_Dy0GGh",
@@ -69,5 +69,5 @@
    "verdict": "not-a-plate"
   }
  },
- "checked": "2026-12-01"
+ "checked": "2026-12-04"
 }

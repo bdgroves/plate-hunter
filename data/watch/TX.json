@@ -3,14 +3,14 @@
  "url": "https://www.myplates.com/",
  "complete": true,
  "pictures": {
-  "/images/EmbossedHomePageAd.jpg": {
-   "src": "https://www.myplates.com/images/EmbossedHomePageAd.jpg",
-   "alt": "Embossed Plate",
-   "verdict": "not-a-plate"
-  },
   "/images/mp49_v2.jpg": {
    "src": "https://www.myplates.com/images/mp49_v2.jpg",
    "alt": "Save Up To 49% On Your Plate",
+   "verdict": "not-a-plate"
+  },
+  "/images/promo2-gifting-desktop.jpg": {
+   "src": "https://www.myplates.com/images/promo2-gifting-desktop.jpg",
+   "alt": "Texas license plates reading GIFTING, wrapped in a gold ribbon and bow",
    "verdict": "not-a-plate"
   },
   "/images/promo2-restyle.jpg": {
@@ -18,36 +18,31 @@
    "alt": "Two Texas license plates, one reading RESTYLE on the Texas flag design and one reading YOR PL8 in black",
    "verdict": "not-a-plate"
   },
-  "/plates/auto.Embossed_CarbonFiber.png": {
-   "src": "https://cdn.myplates.com/plates/auto.Embossed_CarbonFiber.png",
-   "alt": "Carbon Fiber Premium Embossed",
-   "verdict": "rejected"
+  "/plates/auto.BrushedMetalGrill.png": {
+   "src": "https://cdn.myplates.com/plates/auto.BrushedMetalGrill.png",
+   "alt": "Brushed Metal Grill",
+   "verdict": "plate:brushed-metal-grill"
   },
-  "/plates/auto.LoneStar1836.png": {
-   "src": "https://cdn.myplates.com/plates/auto.LoneStar1836.png",
-   "alt": "Lone Star 1836",
-   "verdict": "plate:lone-star-1836"
+  "/plates/auto.ClassicPinkSilver.png": {
+   "src": "https://cdn.myplates.com/plates/auto.ClassicPinkSilver.png",
+   "alt": "Classic Pink - Silver",
+   "verdict": "plate:classic-pink-silver"
   },
-  "/plates/auto.LoneStarRed.png": {
-   "src": "https://cdn.myplates.com/plates/auto.LoneStarRed.png",
-   "alt": "Lone Star Red",
-   "verdict": "plate:lone-star-red"
+  "/plates/auto.LoneStarBadgeBlack.png": {
+   "src": "https://cdn.myplates.com/plates/auto.LoneStarBadgeBlack.png",
+   "alt": "Lone Star Badge Black",
+   "verdict": "pending:TX-lone-star-badge-black"
   },
-  "/plates/auto.LoveHeartBlack.png": {
-   "src": "https://cdn.myplates.com/plates/auto.LoveHeartBlack.png",
-   "alt": "Love Heart Black",
-   "verdict": "plate:love-heart-black"
+  "/plates/auto.NewTexas2.png": {
+   "src": "https://cdn.myplates.com/plates/auto.NewTexas2.png",
+   "alt": "New Texas",
+   "verdict": "plate:new-texas"
   },
-  "/plates/auto.MightyFineBurgers.png": {
-   "src": "https://cdn.myplates.com/plates/auto.MightyFineBurgers.png",
-   "alt": "Mighty Fine Burgers",
-   "verdict": "plate:mighty-fine-burgers"
-  },
-  "/plates/auto.T_Silver.png": {
-   "src": "https://cdn.myplates.com/plates/auto.T_Silver.png",
-   "alt": "Texas Silver 1836",
-   "verdict": "plate:texas-silver-1836"
+  "/plates/f7ch.auto.LoneStarRed.png": {
+   "src": "https://cdn.myplates.com/plates/f7ch.auto.LoneStarRed.png",
+   "alt": "Small Star Red",
+   "verdict": "plate:small-star-red"
   }
  },
- "checked": "2026-11-24"
+ "checked": "2026-12-04"
 }

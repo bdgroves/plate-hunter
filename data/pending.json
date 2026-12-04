@@ -454,6 +454,19 @@
   "likeness": 100,
   "found": "2026-12-01"
  },
+ "CHH-new-plate-2026-12-04": {
+  "state": "CHH",
+  "name": "New plate 2026-12-04",
+  "cat": "other",
+  "img": "CHH-new-plate-2026-12-04.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/146517.jpg",
+  "likeness": 98,
+  "found": "2026-12-04"
+ },
  "CHH-nifco-1": {
   "state": "CHH",
   "name": "Nifco 1",
@@ -818,6 +831,32 @@
   "likeness": 100,
   "found": "2026-12-01"
  },
+ "CHH-whatsapp-2026-10-15-at-8-19-27-am": {
+  "state": "CHH",
+  "name": "Whatsapp 2026-10-15 At 8.19.27 Am",
+  "cat": "other",
+  "img": "CHH-whatsapp-2026-10-15-at-8-19-27-am.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-15%20at%208.19.27%20AM.jpeg",
+  "likeness": 90,
+  "found": "2026-12-04"
+ },
+ "CHH-whatsapp-2026-10-16-at-11-10-14-281-29": {
+  "state": "CHH",
+  "name": "Whatsapp 2026-10-16 At 11.10.14%281%29",
+  "cat": "other",
+  "img": "CHH-whatsapp-2026-10-16-at-11-10-14-281-29.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-16%20at%2011.10.14%281%29.jpeg",
+  "likeness": 95,
+  "found": "2026-12-04"
+ },
  "CMX-ceda": {
   "state": "CMX",
   "name": "CEDA",
@@ -843,6 +882,19 @@
   "picture": "/img/clara-brugada-da-la-bienvenida-a-15-mil-universitarios-al-programa-de-becas-para-transporte/uploads/1795372252164-416789.jpg",
   "likeness": 90,
   "found": "2026-11-24"
+ },
+ "CMX-ciudad-3-12-2026": {
+  "state": "CMX",
+  "name": "Ciudad 3/12/2026",
+  "cat": "other",
+  "img": "CMX-ciudad-3-12-2026.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/semujeres-fortalece-estrategia-contra-la-violencia-digital-presenta-guia-de-atencion-y-capacita-a-mas-de-100-abogadas/uploads/1796324566066-WhatsAppImage2026-12-03at12.52.54PM.jpg",
+  "likeness": 98,
+  "found": "2026-12-04"
  },
  "CMX-consejo-ciudadano": {
   "state": "CMX",
@@ -908,6 +960,45 @@
   "picture": "/img/ciudad-de-mexico-apuesta-por-un-modelo-penitenciario-humanista-con-inversion-de-400-millones-de-pesos/uploads/1795559320079-nuevo_modelo_penitenciario_brugada_cdmx.jpg",
   "likeness": 97,
   "found": "2026-11-26"
+ },
+ "CMX-gobcdmx-x-x": {
+  "state": "CMX",
+  "name": "GOBCDMX",
+  "cat": "other",
+  "img": "CMX-gobcdmx-x-x.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/ciudad-de-mexico-rompe-record-de-lluvias-en-2026-y-reporta-73-por-ciento-menos-afectaciones-en-viviendas/uploads/1796333981457-tlaloque_lluvias_informe_2026_cdmx_brugada.jpg",
+  "likeness": 101,
+  "found": "2026-12-04"
+ },
+ "CMX-gobcdmx-x-x-x": {
+  "state": "CMX",
+  "name": "gobcdmx",
+  "cat": "other",
+  "img": "CMX-gobcdmx-x-x-x.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/ciudad-de-mexico-inaugura-la-clinica-condesa-mas-grande-para-reforzar-la-lucha-contra-el-vih/uploads/1796165647784-clinica_condesa_cdmx_tercera_brugada_cdmx.jpg",
+  "likeness": 91,
+  "found": "2026-12-04"
+ },
+ "CMX-m-s-en-ciudad": {
+  "state": "CMX",
+  "name": "Más en Ciudad",
+  "cat": "other",
+  "img": "CMX-m-s-en-ciudad.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/congreso-feminista-convoca-a-transformar-las-condiciones-de-vida-y-trabajo-de-las-mujeres-en-mexico/uploads/1796332976617-WhatsAppImage2026-12-03at3.19.19PM.jpg",
+  "likeness": 96,
+  "found": "2026-12-04"
  },
  "CMX-ssc": {
   "state": "CMX",
@@ -1792,6 +1883,19 @@
   "picture": "/discontinued/auto.UTSA.png",
   "likeness": 78,
   "found": "2026-10-29"
+ },
+ "TX-lone-star-badge-black": {
+  "state": "TX",
+  "name": "Lone Star Badge Black",
+  "cat": "other",
+  "img": "TX-lone-star-badge-black.webp",
+  "kind": "redesign",
+  "target": "lone-star-badge",
+  "source": "https://www.myplates.com/",
+  "page": "TX",
+  "picture": "/plates/auto.LoneStarBadgeBlack.png",
+  "likeness": 69,
+  "found": "2026-12-04"
  },
  "TX-texas-rangers": {
   "state": "TX",
