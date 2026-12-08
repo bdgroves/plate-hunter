@@ -23,35 +23,30 @@
    "alt": "",
    "verdict": "not-a-plate"
   },
-  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/146517.jpg": {
-   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/146517.jpg?itok=yn2u0RZC",
+  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/1000417778.jpg": {
+   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/1000417778.jpg?itok=qFoJsbva",
    "alt": "",
-   "verdict": "pending:CHH-new-plate-2026-12-04"
+   "verdict": "pending:CHH-new-plate-2026-12-08"
   },
-  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-08%20at%202.40.39%20PM.jpeg": {
-   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-08%20at%202.40.39%20PM.jpeg?itok=1j2I9w3Y",
+  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/221026CUU-PUENTEPALESTINA-01.jpg": {
+   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/221026CUU-PUENTEPALESTINA-01.jpg?itok=gZIEvWuf",
    "alt": "",
-   "verdict": "pending:CHH-whatsapp-2026-10-08-at-2-40-39-pm"
+   "verdict": "pending:CHH-221026cuu-puentepalestina-01"
   },
-  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-13%20at%2014.17.53.jpeg": {
-   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-13%20at%2014.17.53.jpeg?itok=SaQ224o-",
+  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/Seminario%201_2-.jpg": {
+   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/Seminario%201_2-.jpg?itok=t-GU3pDD",
    "alt": "",
-   "verdict": "pending:CHH-whatsapp-2026-10-13-at-14-17-53"
+   "verdict": "pending:CHH-seminario-1-2"
   },
-  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-15%20at%208.19.27%20AM.jpeg": {
-   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-15%20at%208.19.27%20AM.jpeg?itok=rVEYD9QJ",
+  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-14%20at%205.55.35%20PM.jpeg": {
+   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-14%20at%205.55.35%20PM.jpeg?itok=DiejOq6L",
    "alt": "",
-   "verdict": "pending:CHH-whatsapp-2026-10-15-at-8-19-27-am"
+   "verdict": "pending:CHH-whatsapp-2026-10-14-at-5-55-35-pm"
   },
-  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-16%20at%2011.10.14%281%29.jpeg": {
-   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-16%20at%2011.10.14%281%29.jpeg?itok=8Vw3NQJd",
+  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/aprendizaje%20%285%29.JPG": {
+   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/aprendizaje%20%285%29.JPG?itok=ZdWTq7mg",
    "alt": "",
-   "verdict": "pending:CHH-whatsapp-2026-10-16-at-11-10-14-281-29"
-  },
-  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/upch-dron%20%286%29.jpg": {
-   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/upch-dron%20%286%29.jpg?itok=5_Dy0GGh",
-   "alt": "",
-   "verdict": "pending:CHH-upch-dron-286-29"
+   "verdict": "pending:CHH-aprendizaje-285-29"
   },
   "/themes/custom/barrio_chihuahua_jsp/images/Vertical-Institucional-Gobierno-Azul.png": {
    "src": "https://chihuahua.gob.mx/themes/custom/barrio_chihuahua_jsp/images/Vertical-Institucional-Gobierno-Azul.png",
@@ -69,5 +64,5 @@
    "verdict": "not-a-plate"
   }
  },
- "checked": "2026-12-04"
+ "checked": "2026-12-08"
 }

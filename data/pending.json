@@ -25,6 +25,19 @@
   "likeness": 93,
   "found": "2026-11-05"
  },
+ "CHH-221026cuu-puentepalestina-01": {
+  "state": "CHH",
+  "name": "221026Cuu-Puentepalestina-01",
+  "cat": "other",
+  "img": "CHH-221026cuu-puentepalestina-01.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/221026CUU-PUENTEPALESTINA-01.jpg",
+  "likeness": 95,
+  "found": "2026-12-08"
+ },
  "CHH-253d5c44-7d30-4665-a3ca-fea033e22303": {
   "state": "CHH",
   "name": "253D5C44-7D30-4665-A3Ca Fea033E22303",
@@ -50,6 +63,19 @@
   "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-09/426e729c-e0b7-4bc0-a012-61d2a81cfe6e.jpeg",
   "likeness": 94,
   "found": "2026-10-29"
+ },
+ "CHH-aprendizaje-285-29": {
+  "state": "CHH",
+  "name": "Aprendizaje %285%29",
+  "cat": "other",
+  "img": "CHH-aprendizaje-285-29.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/aprendizaje%20%285%29.JPG",
+  "likeness": 92,
+  "found": "2026-12-08"
  },
  "CHH-boquilla-trail-run-2026-285-29": {
   "state": "CHH",
@@ -467,6 +493,19 @@
   "likeness": 98,
   "found": "2026-12-04"
  },
+ "CHH-new-plate-2026-12-08": {
+  "state": "CHH",
+  "name": "New plate 2026-12-08",
+  "cat": "other",
+  "img": "CHH-new-plate-2026-12-08.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/1000417778.jpg",
+  "likeness": 94,
+  "found": "2026-12-08"
+ },
  "CHH-nifco-1": {
   "state": "CHH",
   "name": "Nifco 1",
@@ -479,6 +518,19 @@
   "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-09/NIFCO%201.jpeg",
   "likeness": 98,
   "found": "2026-11-24"
+ },
+ "CHH-seminario-1-2": {
+  "state": "CHH",
+  "name": "Seminario 1 2",
+  "cat": "other",
+  "img": "CHH-seminario-1-2.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/Seminario%201_2-.jpg",
+  "likeness": 98,
+  "found": "2026-12-08"
  },
  "CHH-upch-dron-286-29": {
   "state": "CHH",
@@ -831,6 +883,19 @@
   "likeness": 100,
   "found": "2026-12-01"
  },
+ "CHH-whatsapp-2026-10-14-at-5-55-35-pm": {
+  "state": "CHH",
+  "name": "Whatsapp 2026-10-14 At 5.55.35 Pm",
+  "cat": "other",
+  "img": "CHH-whatsapp-2026-10-14-at-5-55-35-pm.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-14%20at%205.55.35%20PM.jpeg",
+  "likeness": 102,
+  "found": "2026-12-08"
+ },
  "CHH-whatsapp-2026-10-15-at-8-19-27-am": {
   "state": "CHH",
   "name": "Whatsapp 2026-10-15 At 8.19.27 Am",
@@ -1012,6 +1077,32 @@
   "picture": "/api/uploads/1777403474422-1001234185.jpg",
   "likeness": 91,
   "found": "2026-10-29"
+ },
+ "CMX-ssc-x": {
+  "state": "CMX",
+  "name": "SSC",
+  "cat": "other",
+  "img": "CMX-ssc-x.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/te-ha-llegado-un-codigo-de-seis-digitos-sin-solicitarlo-tu-whatsapp-podria-estar-en-riesgo-ssc-alerta-sobre-robo-de-cuentas/uploads/1796694108943-alerta_whatsapp_imagen_unida.jpg",
+  "likeness": 95,
+  "found": "2026-12-08"
+ },
+ "CMX-x-clara-brugada-molina": {
+  "state": "CMX",
+  "name": "X: Clara Brugada Molina",
+  "cat": "other",
+  "img": "CMX-x-clara-brugada-molina.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/milpa-alta-apuesta-por-un-mejor-sistema-de-transporte-servicios-medicos-gratuitos-y-apoyo-al-campo-con-nuevos-proyectos/uploads/1796689088663-79117.jpg",
+  "likeness": 94,
+  "found": "2026-12-08"
  },
  "COA-asistencia-social": {
   "state": "COA",
