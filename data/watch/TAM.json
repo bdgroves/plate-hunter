@@ -8,25 +8,25 @@
    "alt": "Gobierno del Estado de Tamaulipas",
    "verdict": "not-a-plate"
   },
-  "/wp-content/themes/gobtam-2022/img/telefonos/TELEFONOS_070.png": {
-   "src": "https://tamaulipas.gob.mx/wp-content/themes/gobtam-2022/img/telefonos/TELEFONOS_070.png",
+  "/wp-content/themes/gobtam-2022/img/telefonos/2026/TELEFONOS-070.png": {
+   "src": "https://tamaulipas.gob.mx/wp-content/themes/gobtam-2022/img/telefonos/2026/TELEFONOS-070.png",
    "alt": "065 Cruz Roja",
    "verdict": "not-a-plate"
   },
-  "/wp-content/themes/gobtam-2022/img/telefonos/TELEFONOS_089.png": {
-   "src": "https://tamaulipas.gob.mx/wp-content/themes/gobtam-2022/img/telefonos/TELEFONOS_089.png",
+  "/wp-content/themes/gobtam-2022/img/telefonos/2026/TELEFONOS-089.png": {
+   "src": "https://tamaulipas.gob.mx/wp-content/themes/gobtam-2022/img/telefonos/2026/TELEFONOS-089.png",
    "alt": "089 Denuncia anonima",
    "verdict": "not-a-plate"
   },
-  "/wp-content/themes/gobtam-2022/img/telefonos/TELEFONOS_800.png": {
-   "src": "https://tamaulipas.gob.mx/wp-content/themes/gobtam-2022/img/telefonos/TELEFONOS_800.png",
+  "/wp-content/themes/gobtam-2022/img/telefonos/2026/TELEFONOS-8343188000.png": {
+   "src": "https://tamaulipas.gob.mx/wp-content/themes/gobtam-2022/img/telefonos/2026/TELEFONOS-8343188000.png",
    "alt": "089 Denuncia Ciudadana",
    "verdict": "not-a-plate"
   },
-  "/wp-content/themes/gobtam-2022/img/telefonos/TELEFONOS_911.png": {
-   "src": "https://tamaulipas.gob.mx/wp-content/themes/gobtam-2022/img/telefonos/TELEFONOS_911.png",
+  "/wp-content/themes/gobtam-2022/img/telefonos/2026/TELEFONOS-911.png": {
+   "src": "https://tamaulipas.gob.mx/wp-content/themes/gobtam-2022/img/telefonos/2026/TELEFONOS-911.png",
    "alt": "911 Emergencias",
-   "verdict": "unreadable"
+   "verdict": "not-a-plate"
   },
   "/wp-content/uploads/2025/03/SFT-005-2025.-Invita-Gobierno-de-Tamaulipas-a-aprovechar-el-50-de-descuento-en-recargos-y-a-regularizar-la-tenencia-vehicular-1-850x500.jpeg": {
    "src": "https://tamaulipas.gob.mx/wp-content/uploads/2025/03/SFT-005-2025.-Invita-Gobierno-de-Tamaulipas-a-aprovechar-el-50-de-descuento-en-recargos-y-a-regularizar-la-tenencia-vehicular-1-850x500.jpeg",
@@ -59,5 +59,5 @@
    "verdict": "not-a-plate"
   }
  },
- "checked": "2026-10-29"
+ "checked": "2026-12-11"
 }

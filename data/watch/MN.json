@@ -233,6 +233,11 @@
    "alt": "Sample of a Saint Mary's University license plate",
    "verdict": "plate:collegiate-u-of-m-duluth"
   },
+  "/files/dvs/Law%20Enforcement%20Memorial%20Design%202%20-%20Text%20-%201500px%20wide.png": {
+   "src": "https://assets.dps.mn.gov/files/dvs/Law%20Enforcement%20Memorial%20Design%202%20-%20Text%20-%201500px%20wide.png?v=1796923063",
+   "alt": "License plate with black background and downtown skylines in gray across top. LEMA memorial on left side.",
+   "verdict": "pending:MN-rotary-club"
+  },
   "/files/dvs/Law-Enforcement-Memorial-Text-1500x751.jpg": {
    "src": "https://assets.dps.mn.gov/files/dvs/Law-Enforcement-Memorial-Text-1500x751.jpg?v=1765415469",
    "alt": "Sample of a Law Enforcement Memorial license plate",
@@ -484,5 +489,5 @@
    "verdict": "not-a-plate"
   }
  },
- "checked": "2026-11-26"
+ "checked": "2026-12-11"
 }

@@ -23,30 +23,35 @@
    "alt": "",
    "verdict": "not-a-plate"
   },
-  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/1000417778.jpg": {
-   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/1000417778.jpg?itok=qFoJsbva",
+  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/850848931_1524079233086740_5732814295659379196_n.jpg": {
+   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/850848931_1524079233086740_5732814295659379196_n.jpg?itok=MhmyJQVJ",
    "alt": "",
-   "verdict": "pending:CHH-new-plate-2026-12-08"
+   "verdict": "pending:CHH-new-plate-2026-12-11-x-x"
   },
-  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/221026CUU-PUENTEPALESTINA-01.jpg": {
-   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/221026CUU-PUENTEPALESTINA-01.jpg?itok=gZIEvWuf",
+  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/CURSO-IA%20%2814%29.jpeg": {
+   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/CURSO-IA%20%2814%29.jpeg?itok=P-LsXcDH",
    "alt": "",
-   "verdict": "pending:CHH-221026cuu-puentepalestina-01"
+   "verdict": "pending:CHH-curso-ia-2814-29"
   },
-  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/Seminario%201_2-.jpg": {
-   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/Seminario%201_2-.jpg?itok=t-GU3pDD",
+  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/Conecta%203.jpeg": {
+   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/Conecta%203.jpeg?itok=nVspzT3w",
    "alt": "",
-   "verdict": "pending:CHH-seminario-1-2"
+   "verdict": "pending:CHH-conecta-3"
   },
-  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-14%20at%205.55.35%20PM.jpeg": {
-   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-14%20at%205.55.35%20PM.jpeg?itok=DiejOq6L",
+  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/E9.jpeg": {
+   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/E9.jpeg?itok=P0TIvnvH",
    "alt": "",
-   "verdict": "pending:CHH-whatsapp-2026-10-14-at-5-55-35-pm"
+   "verdict": "pending:CHH-new-plate-2026-12-11"
   },
-  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/aprendizaje%20%285%29.JPG": {
-   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/aprendizaje%20%285%29.JPG?itok=ZdWTq7mg",
+  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/U1.jpeg": {
+   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/U1.jpeg?itok=QPEe9Icl",
    "alt": "",
-   "verdict": "pending:CHH-aprendizaje-285-29"
+   "verdict": "pending:CHH-new-plate-2026-12-11-x"
+  },
+  "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-20%20at%2011.21.08%20AM.jpeg": {
+   "src": "https://chihuahua.gob.mx/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-20%20at%2011.21.08%20AM.jpeg?itok=YkKbWgBs",
+   "alt": "",
+   "verdict": "pending:CHH-whatsapp-2026-10-20-at-11-21-08-am"
   },
   "/themes/custom/barrio_chihuahua_jsp/images/Vertical-Institucional-Gobierno-Azul.png": {
    "src": "https://chihuahua.gob.mx/themes/custom/barrio_chihuahua_jsp/images/Vertical-Institucional-Gobierno-Azul.png",
@@ -64,5 +69,5 @@
    "verdict": "not-a-plate"
   }
  },
- "checked": "2026-12-08"
+ "checked": "2026-12-11"
 }

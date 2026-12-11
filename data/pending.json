@@ -103,6 +103,19 @@
   "likeness": 85,
   "found": "2026-11-26"
  },
+ "CHH-conecta-3": {
+  "state": "CHH",
+  "name": "Conecta 3",
+  "cat": "other",
+  "img": "CHH-conecta-3.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/Conecta%203.jpeg",
+  "likeness": 89,
+  "found": "2026-12-11"
+ },
  "CHH-curso-educacionespecial-281-29": {
   "state": "CHH",
   "name": "Curso-Educacionespecial %281%29",
@@ -115,6 +128,19 @@
   "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-09/CURSO-EDUCACIONESPECIAL%20%281%29.jpeg",
   "likeness": 98,
   "found": "2026-11-09"
+ },
+ "CHH-curso-ia-2814-29": {
+  "state": "CHH",
+  "name": "Curso-Ia %2814%29",
+  "cat": "other",
+  "img": "CHH-curso-ia-2814-29.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/CURSO-IA%20%2814%29.jpeg",
+  "likeness": 96,
+  "found": "2026-12-11"
  },
  "CHH-desviaci-c3-b3n-mlb-cambio-ruta-2-cambio": {
   "state": "CHH",
@@ -505,6 +531,45 @@
   "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/1000417778.jpg",
   "likeness": 94,
   "found": "2026-12-08"
+ },
+ "CHH-new-plate-2026-12-11": {
+  "state": "CHH",
+  "name": "New plate 2026-12-11",
+  "cat": "other",
+  "img": "CHH-new-plate-2026-12-11.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/E9.jpeg",
+  "likeness": 95,
+  "found": "2026-12-11"
+ },
+ "CHH-new-plate-2026-12-11-x": {
+  "state": "CHH",
+  "name": "New plate 2026-12-11",
+  "cat": "other",
+  "img": "CHH-new-plate-2026-12-11-x.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/U1.jpeg",
+  "likeness": 100,
+  "found": "2026-12-11"
+ },
+ "CHH-new-plate-2026-12-11-x-x": {
+  "state": "CHH",
+  "name": "New plate 2026-12-11",
+  "cat": "other",
+  "img": "CHH-new-plate-2026-12-11-x-x.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/850848931_1524079233086740_5732814295659379196_n.jpg",
+  "likeness": 94,
+  "found": "2026-12-11"
  },
  "CHH-nifco-1": {
   "state": "CHH",
@@ -922,6 +987,19 @@
   "likeness": 95,
   "found": "2026-12-04"
  },
+ "CHH-whatsapp-2026-10-20-at-11-21-08-am": {
+  "state": "CHH",
+  "name": "Whatsapp 2026-10-20 At 11.21.08 Am",
+  "cat": "other",
+  "img": "CHH-whatsapp-2026-10-20-at-11-21-08-am.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-20%20at%2011.21.08%20AM.jpeg",
+  "likeness": 99,
+  "found": "2026-12-11"
+ },
  "CMX-ceda": {
   "state": "CMX",
   "name": "CEDA",
@@ -934,6 +1012,19 @@
   "picture": "/api/uploads/1777413574963-IMG_5971.jpg",
   "likeness": 95,
   "found": "2026-10-29"
+ },
+ "CMX-ciudad-10-12-2026": {
+  "state": "CMX",
+  "name": "Ciudad 10/12/2026",
+  "cat": "other",
+  "img": "CMX-ciudad-10-12-2026.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/gobierno-capitalino-dedicara-2027-a-cuauhtemoc-cardenas-buscan-acercar-su-legado-democratico-a-nuevas-generaciones/uploads/1796922357185-b61239c0-34e8-486f-8add-491ed4bd9e05.jpg",
+  "likeness": 86,
+  "found": "2026-12-11"
  },
  "CMX-ciudad-23-11-2026": {
   "state": "CMX",
@@ -1065,6 +1156,19 @@
   "likeness": 96,
   "found": "2026-12-04"
  },
+ "CMX-metrob-s-cdmx": {
+  "state": "CMX",
+  "name": "METROBÚS CDMX",
+  "cat": "other",
+  "img": "CMX-metrob-s-cdmx.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/ojo-con-tus-traslados-metrobus-cerrara-estaciones-de-las-lineas-6-y-7-por-peregrinaciones-en-la-gam/uploads/1796930282249-Capturadepantalla2026-12-10131558.jpg",
+  "likeness": 90,
+  "found": "2026-12-11"
+ },
  "CMX-ssc": {
   "state": "CMX",
   "name": "SSC",
@@ -1090,6 +1194,19 @@
   "picture": "/img/te-ha-llegado-un-codigo-de-seis-digitos-sin-solicitarlo-tu-whatsapp-podria-estar-en-riesgo-ssc-alerta-sobre-robo-de-cuentas/uploads/1796694108943-alerta_whatsapp_imagen_unida.jpg",
   "likeness": 95,
   "found": "2026-12-08"
+ },
+ "CMX-ssc-x-x": {
+  "state": "CMX",
+  "name": "SSC",
+  "cat": "other",
+  "img": "CMX-ssc-x-x.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/cobros-cerca-de-la-basilica-disparan-contra-el-suelo-para-intimidar-a-peregrinos-que-se-negaron-a-pagar-una-cuota/uploads/1796932617213-WhatsAppImage2026-12-10at13.46.35.jpg",
+  "likeness": 99,
+  "found": "2026-12-11"
  },
  "CMX-x-clara-brugada-molina": {
   "state": "CMX",
@@ -1662,6 +1779,19 @@
   "picture": "/images/gabinete/yarabi-avila.jpg",
   "likeness": 84,
   "found": "2026-12-01"
+ },
+ "MN-rotary-club": {
+  "state": "MN",
+  "name": "Rotary Club",
+  "cat": "hobby",
+  "img": "MN-rotary-club.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://dps.mn.gov/divisions/dvs/vehicle/license-plates/specialized-license-plates",
+  "page": "MN",
+  "picture": "/files/dvs/Law%20Enforcement%20Memorial%20Design%202%20-%20Text%20-%201500px%20wide.png",
+  "likeness": 73,
+  "found": "2026-12-11"
  },
  "MS-vanity-passenger": {
   "state": "MS",
