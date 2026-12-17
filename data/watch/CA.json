@@ -607,7 +607,12 @@
    "src": "https://www.dmv.ca.gov/portal/uploads/2024/12/artsT_150.jpg",
    "alt": "Arts Council California license plate SAM123.",
    "verdict": "plate:arts-council"
+  },
+  "/portal/uploads/2026/12/SF49erPlateSample-1024x520.png": {
+   "src": "https://www.dmv.ca.gov/portal/uploads/2026/12/SF49erPlateSample-1024x520.png",
+   "alt": "San Francisco Forty-Niners special interest license plate.",
+   "verdict": "pending:CA-san-francisco-49ers-sequential-50"
   }
  },
- "checked": "2026-10-26"
+ "checked": "2026-12-17"
 }

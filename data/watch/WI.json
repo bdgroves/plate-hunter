@@ -103,6 +103,11 @@
    "alt": "University of Wisconsin higher education license plate.",
    "verdict": "plate:university-of-wisconsin-higher-education"
   },
+  "/PublishingImages/dmv/shared/plates/car.png": {
+   "src": "https://wisconsindot.gov/PublishingImages/dmv/shared/plates/car.png",
+   "alt": "Iola Car Show license plate",
+   "verdict": "pending:WI-iola-car-show"
+  },
   "/PublishingImages/dmv/shared/plates/ccc-plate-200px.png": {
    "src": "https://wisconsindot.gov/PublishingImages/dmv/shared/plates/ccc-plate-200px.png",
    "alt": "CCC plate",
@@ -318,6 +323,11 @@
    "alt": "Civil Air Patrol license plate",
    "verdict": "plate:civil-air-patrol"
   },
+  "/PublishingImages/dmv/shared/plates/rty.png": {
+   "src": "https://wisconsindot.gov/PublishingImages/dmv/shared/plates/rty.png",
+   "alt": "Rotary International License Plate",
+   "verdict": "pending:WI-rotary-international"
+  },
   "/PublishingImages/dmv/shared/plates/salutes-vets.gif": {
    "src": "https://wisconsindot.gov/PublishingImages/dmv/shared/plates/salutes-vets.gif",
    "alt": "Wisconsin salutes veterans license plate.",
@@ -364,5 +374,5 @@
    "verdict": "not-a-plate"
   }
  },
- "checked": "2026-11-19"
+ "checked": "2026-12-17"
 }

@@ -12,6 +12,19 @@
   "likeness": 92,
   "found": "2026-10-29"
  },
+ "CA-san-francisco-49ers-sequential-50": {
+  "state": "CA",
+  "name": "San Francisco 49ers Sequential: $50",
+  "cat": "sports",
+  "img": "CA-san-francisco-49ers-sequential-50.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://www.dmv.ca.gov/portal/vehicle-registration/license-plates-decals-and-placards/license-plates/special-interest-special-license-plates/",
+  "page": "CA",
+  "picture": "/portal/uploads/2026/12/SF49erPlateSample-1024x520.png",
+  "likeness": 82,
+  "found": "2026-12-17"
+ },
  "CHH-090926-juarez-mesaseguridad-01": {
   "state": "CHH",
   "name": "090926-Juarez-Mesaseguridad-01",
@@ -64,6 +77,19 @@
   "likeness": 94,
   "found": "2026-10-29"
  },
+ "CHH-apoyos-camargo-283-29": {
+  "state": "CHH",
+  "name": "Apoyos-Camargo %283%29",
+  "cat": "other",
+  "img": "CHH-apoyos-camargo-283-29.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/APOYOS-CAMARGO%20%283%29.jpeg",
+  "likeness": 99,
+  "found": "2026-12-17"
+ },
  "CHH-aprendizaje-285-29": {
   "state": "CHH",
   "name": "Aprendizaje %285%29",
@@ -89,6 +115,19 @@
   "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-09/Boquilla%20Trail%20Run%202026%20%285%29.jpeg",
   "likeness": 92,
   "found": "2026-11-02"
+ },
+ "CHH-capacitacion-2812-29": {
+  "state": "CHH",
+  "name": "Capacitacion %2812%29",
+  "cat": "other",
+  "img": "CHH-capacitacion-2812-29.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/capacitacion%20%2812%29.JPG",
+  "likeness": 92,
+  "found": "2026-12-17"
  },
  "CHH-casa-juarez-de-taman-cc-83o-grande": {
   "state": "CHH",
@@ -610,6 +649,19 @@
   "likeness": 90,
   "found": "2026-12-15"
  },
+ "CHH-new-plate-2026-12-17": {
+  "state": "CHH",
+  "name": "New plate 2026-12-17",
+  "cat": "other",
+  "img": "CHH-new-plate-2026-12-17.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/F1.jpeg",
+  "likeness": 87,
+  "found": "2026-12-17"
+ },
  "CHH-nifco-1": {
   "state": "CHH",
   "name": "Nifco 1",
@@ -622,6 +674,19 @@
   "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-09/NIFCO%201.jpeg",
   "likeness": 98,
   "found": "2026-11-24"
+ },
+ "CHH-para-bole-22-281-29": {
+  "state": "CHH",
+  "name": "Para Bole 22 %281%29",
+  "cat": "other",
+  "img": "CHH-para-bole-22-281-29.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/para%20bole%2022%20%281%29.jpg",
+  "likeness": 99,
+  "found": "2026-12-17"
  },
  "CHH-san-judas-28-282-29": {
   "state": "CHH",
@@ -1078,6 +1143,32 @@
   "likeness": 99,
   "found": "2026-12-11"
  },
+ "CHH-whatsapp-2026-10-21-at-10-14-56-281-29": {
+  "state": "CHH",
+  "name": "Whatsapp 2026-10-21 At 10.14.56%281%29",
+  "cat": "other",
+  "img": "CHH-whatsapp-2026-10-21-at-10-14-56-281-29.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-21%20at%2010.14.56%281%29.jpeg",
+  "likeness": 89,
+  "found": "2026-12-17"
+ },
+ "CHH-whatsapp-2026-10-26-at-12-50-47-pm-281-2": {
+  "state": "CHH",
+  "name": "Whatsapp 2026-10-26 At 12.50.47 Pm %281%29",
+  "cat": "other",
+  "img": "CHH-whatsapp-2026-10-26-at-12-50-47-pm-281-2.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-26%20at%2012.50.47%20PM%20%281%29.jpeg",
+  "likeness": 94,
+  "found": "2026-12-17"
+ },
  "CMX-alcald-a-lvaro-obreg-n": {
   "state": "CMX",
   "name": "Alcaldía Álvaro Obregón",
@@ -1155,6 +1246,19 @@
   "picture": "/img/semujeres-fortalece-estrategia-contra-la-violencia-digital-presenta-guia-de-atencion-y-capacita-a-mas-de-100-abogadas/uploads/1796324566066-WhatsAppImage2026-12-03at12.52.54PM.jpg",
   "likeness": 98,
   "found": "2026-12-04"
+ },
+ "CMX-congreso-de-la-ciudad-de-m-xico": {
+  "state": "CMX",
+  "name": "Congreso de la Ciudad de México",
+  "cat": "other",
+  "img": "CMX-congreso-de-la-ciudad-de-m-xico.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/tu-renta-sube-cada-ano-gobierno-capitalino-aprueba-nuevas-reglas-para-los-alquileres/uploads/1797470826333-HZrk96pXUAE_6eW.jpg",
+  "likeness": 97,
+  "found": "2026-12-17"
  },
  "CMX-consejo-ciudadano": {
   "state": "CMX",
@@ -1286,6 +1390,19 @@
   "likeness": 90,
   "found": "2026-12-11"
  },
+ "CMX-profeco": {
+  "state": "CMX",
+  "name": "PROFECO",
+  "cat": "other",
+  "img": "CMX-profeco.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/que-conviene-llevar-a-la-cena-de-navidad-profeco-pone-los-precios-sobre-la-mesa/uploads/1797468404567-HZsJnNmXYAEHi5C.jpg",
+  "likeness": 87,
+  "found": "2026-12-17"
+ },
  "CMX-ssc": {
   "state": "CMX",
   "name": "SSC",
@@ -1337,6 +1454,19 @@
   "picture": "/img/milpa-alta-apuesta-por-un-mejor-sistema-de-transporte-servicios-medicos-gratuitos-y-apoyo-al-campo-con-nuevos-proyectos/uploads/1796689088663-79117.jpg",
   "likeness": 94,
   "found": "2026-12-08"
+ },
+ "CMX-x-metro-cdmx": {
+  "state": "CMX",
+  "name": "X: METRO CDMX",
+  "cat": "other",
+  "img": "CMX-x-metro-cdmx.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/usas-la-linea-3-del-metro-toma-nota-asi-se-prepara-para-su-renovacion-en-2027/uploads/1797471483881-HZraJVgXIAAB2Az.jpg",
+  "likeness": 92,
+  "found": "2026-12-17"
  },
  "COA-asistencia-social": {
   "state": "COA",
@@ -2364,6 +2494,32 @@
   "picture": "/wp-content/uploads/zionpark-1.png",
   "likeness": 80,
   "found": "2026-10-29"
+ },
+ "WI-iola-car-show": {
+  "state": "WI",
+  "name": "Iola Car Show",
+  "cat": "other",
+  "img": "WI-iola-car-show.webp",
+  "kind": "redesign",
+  "target": "iola-car-show",
+  "source": "https://wisconsindot.gov/Pages/dmv/vehicles/title-plates/special.aspx",
+  "page": "WI",
+  "picture": "/PublishingImages/dmv/shared/plates/car.png",
+  "likeness": 65,
+  "found": "2026-12-17"
+ },
+ "WI-rotary-international": {
+  "state": "WI",
+  "name": "Rotary International",
+  "cat": "hobby",
+  "img": "WI-rotary-international.webp",
+  "kind": "redesign",
+  "target": "rotary-international",
+  "source": "https://wisconsindot.gov/Pages/dmv/vehicles/title-plates/special.aspx",
+  "page": "WI",
+  "picture": "/PublishingImages/dmv/shared/plates/rty.png",
+  "likeness": 60,
+  "found": "2026-12-17"
  },
  "WI-whitetails": {
   "state": "WI",
