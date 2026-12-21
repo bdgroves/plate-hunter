@@ -5,64 +5,64 @@
  "pictures": {
   "/images/platesmain/agriculture.jpg": {
    "src": "https://dmv.nv.gov/images/platesmain/agriculture.jpg",
-   "alt": "",
+   "alt": "Agriculture plate design",
    "verdict": "plate:agriculture"
   },
   "/images/platesmain/bighorns.png": {
    "src": "https://dmv.nv.gov/images/platesmain/bighorns.png",
-   "alt": "",
+   "alt": "Nevada Bighorns Unlimited plate design",
    "verdict": "plate:nevada-bighorns-unlimited"
   },
   "/images/platesmain/desert_conservation.png": {
    "src": "https://dmv.nv.gov/images/platesmain/desert_conservation.png",
-   "alt": "",
+   "alt": "Desert Conservation plate design",
    "verdict": "plate:desert-conservation"
   },
   "/images/platesmain/ducksunlimited.jpg": {
    "src": "https://dmv.nv.gov/images/platesmain/ducksunlimited.jpg",
-   "alt": "",
+   "alt": "Ducks Unlimited plate design",
    "verdict": "new:ducks-unlimited"
   },
   "/images/platesmain/missing_children.jpg": {
    "src": "https://dmv.nv.gov/images/platesmain/missing_children.jpg",
-   "alt": "",
+   "alt": "Missing and Exploited Children plate design",
    "verdict": "plate:missing-and-exploited-children"
   },
   "/images/platesmain/mobmuseum.jpg": {
    "src": "https://dmv.nv.gov/images/platesmain/mobmuseum.jpg",
-   "alt": "",
+   "alt": "Mob Museum plate design",
    "verdict": "new:the-mob-museum"
   },
   "/images/platesmain/mt_charleston.jpg": {
    "src": "https://dmv.nv.gov/images/platesmain/mt_charleston.jpg",
-   "alt": "",
+   "alt": "Mount Charleston plate design",
    "verdict": "plate:mount-charleston"
   },
   "/images/platesmain/nsu.jpg": {
    "src": "https://dmv.nv.gov/images/platesmain/nsu.jpg",
-   "alt": "",
+   "alt": "Nevada State University plate design",
    "verdict": "pending:NV-nevada-state-university"
   },
   "/images/platesmain/nvcasa.jpg": {
    "src": "https://dmv.nv.gov/images/platesmain/nvcasa.jpg",
-   "alt": "",
+   "alt": "NV C.A.S.A. plate design",
    "verdict": "not-for-cars"
   },
   "/images/platesmain/rosemanuni.jpg": {
    "src": "https://dmv.nv.gov/images/platesmain/rosemanuni.jpg",
-   "alt": "",
+   "alt": "Roseman University plate design",
    "verdict": "pending:NV-roseman-university"
   },
   "/images/platesmain/support_wildlife.jpg": {
    "src": "https://dmv.nv.gov/images/platesmain/support_wildlife.jpg",
-   "alt": "",
+   "alt": "Support Wildlife plate design",
    "verdict": "plate:support-wildlife"
   },
   "/images/platesmain/veteranwhoisdisabled.jpg": {
    "src": "https://dmv.nv.gov/images/platesmain/veteranwhoisdisabled.jpg",
-   "alt": "",
+   "alt": "Veteran Who is Disabled plate design",
    "verdict": "rejected"
   }
  },
- "checked": "2026-11-09"
+ "checked": "2026-12-21"
 }
