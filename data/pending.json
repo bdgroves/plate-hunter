@@ -298,6 +298,19 @@
   "likeness": 66,
   "found": "2026-12-01"
  },
+ "CHH-img-3272-de-taman-cc-83o-grande": {
+  "state": "CHH",
+  "name": "Img 3272 De Taman%Cc%83O Grande",
+  "cat": "other",
+  "img": "CHH-img-3272-de-taman-cc-83o-grande.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/IMG_3272%20de%20taman%CC%83o%20grande.jpeg",
+  "likeness": 102,
+  "found": "2026-12-24"
+ },
  "CHH-img-3335": {
   "state": "CHH",
   "name": "Img 3335",
@@ -713,6 +726,32 @@
   "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/2%20%2810%29.jpeg",
   "likeness": 89,
   "found": "2026-12-21"
+ },
+ "CHH-new-plate-2026-12-24": {
+  "state": "CHH",
+  "name": "New plate 2026-12-24",
+  "cat": "other",
+  "img": "CHH-new-plate-2026-12-24.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/S1.jpeg",
+  "likeness": 96,
+  "found": "2026-12-24"
+ },
+ "CHH-new-plate-2026-12-24-x": {
+  "state": "CHH",
+  "name": "New plate 2026-12-24",
+  "cat": "other",
+  "img": "CHH-new-plate-2026-12-24-x.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-11/1.jpeg",
+  "likeness": 87,
+  "found": "2026-12-24"
  },
  "CHH-nifco-1": {
   "state": "CHH",
@@ -1234,6 +1273,19 @@
   "likeness": 94,
   "found": "2026-12-17"
  },
+ "CHH-whatsapp-2026-10-27-at-10-18-38-am": {
+  "state": "CHH",
+  "name": "Whatsapp 2026-10-27 At 10.18.38 Am",
+  "cat": "other",
+  "img": "CHH-whatsapp-2026-10-27-at-10-18-38-am.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-27%20at%2010.18.38%20AM.jpeg",
+  "likeness": 88,
+  "found": "2026-12-24"
+ },
  "CHH-whatsapp-2026-10-27-at-12-43-35-281-29": {
   "state": "CHH",
   "name": "Whatsapp 2026-10-27 At 12.43.35%281%29",
@@ -1246,6 +1298,32 @@
   "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-27%20at%2012.43.35%281%29.jpeg",
   "likeness": 98,
   "found": "2026-12-21"
+ },
+ "CHH-whatsapp-2026-10-30-at-10-04-10-am": {
+  "state": "CHH",
+  "name": "Whatsapp 2026-10-30 At 10.04.10 Am",
+  "cat": "other",
+  "img": "CHH-whatsapp-2026-10-30-at-10-04-10-am.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/WhatsApp%20Image%202026-10-30%20at%2010.04.10%20AM.jpeg",
+  "likeness": 100,
+  "found": "2026-12-24"
+ },
+ "CHH-whatsapp-2026-11-01-at-2-09-42-pm": {
+  "state": "CHH",
+  "name": "Whatsapp 2026-11-01 At 2.09.42 Pm",
+  "cat": "other",
+  "img": "CHH-whatsapp-2026-11-01-at-2-09-42-pm.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-11/WhatsApp%20Image%202026-11-01%20at%202.09.42%20PM.jpeg",
+  "likeness": 97,
+  "found": "2026-12-24"
  },
  "CMX-alcald-a-lvaro-obreg-n": {
   "state": "CMX",
@@ -1351,6 +1429,19 @@
   "likeness": 99,
   "found": "2026-11-26"
  },
+ "CMX-consejo-ciudadano-x": {
+  "state": "CMX",
+  "name": "Consejo Ciudadano",
+  "cat": "other",
+  "img": "CMX-consejo-ciudadano-x.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/acudes-a-surtir-tu-negocio-en-la-central-de-abasto-asi-puedes-recibir-orientacion-ante-robos-fraudes-y-extorsiones/uploads/1798075064982-HaLoBXPWIAAq-TZ.jpg",
+  "likeness": 91,
+  "found": "2026-12-24"
+ },
  "CMX-creado-con-ia": {
   "state": "CMX",
   "name": "CREADO CON IA",
@@ -1389,6 +1480,19 @@
   "picture": "/img/fmi-renueva-linea-de-credito/uploads/1794617763292-IMG_8423.jpg",
   "likeness": 93,
   "found": "2026-11-19"
+ },
+ "CMX-foto-sgirpc": {
+  "state": "CMX",
+  "name": "Foto: SGIRPC",
+  "cat": "other",
+  "img": "CMX-foto-sgirpc.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/explosion-por-pirotecnia-durante-cortejo-funebre-deja-a-cuatro-personas-heridas-en-la-gam/uploads/1798068348845-HaQRTEGWEAA2gir.jpg",
+  "likeness": 97,
+  "found": "2026-12-24"
  },
  "CMX-gobcdmx": {
   "state": "CMX",
@@ -1494,6 +1598,19 @@
   "likeness": 87,
   "found": "2026-12-17"
  },
+ "CMX-secretar-a-de-cultura": {
+  "state": "CMX",
+  "name": "Secretaría de Cultura",
+  "cat": "other",
+  "img": "CMX-secretar-a-de-cultura.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/te-apasiona-la-poesia-buscan-quien-encabece-una-nueva-etapa-en-la-casa-del-poeta-ramon-lopez-velarde/uploads/1797642339038-HKZ8A7nWYAA6UV3.jpg",
+  "likeness": 97,
+  "found": "2026-12-24"
+ },
  "CMX-sedema": {
   "state": "CMX",
   "name": "SEDEMA",
@@ -1558,6 +1675,19 @@
   "picture": "/img/mas-de-25-anos-ejerciendo-con-vocacion-responsabilidad-y-compromiso-asi-reconocen-la-trayectoria-de-mil-437-policias/uploads/1797554967472-HZw92EdXcAAQv5Z.jpg",
   "likeness": 94,
   "found": "2026-12-21"
+ },
+ "CMX-stc-metro": {
+  "state": "CMX",
+  "name": "STC METRO",
+  "cat": "other",
+  "img": "CMX-stc-metro.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/planeas-trasladarte-durante-las-fiestas-navidenas-estos-son-los-horarios-del-metro-para-el-24-y-25-de-diciembre/uploads/1797891953523-fc2e460b-f8dc-40f2-81d5-bf1904eaa651.jpg",
+  "likeness": 92,
+  "found": "2026-12-24"
  },
  "CMX-x-clara-brugada-molina": {
   "state": "CMX",
@@ -1702,6 +1832,19 @@
   "likeness": 93,
   "found": "2026-11-26"
  },
+ "COA-econom-a-x-x-x-x": {
+  "state": "COA",
+  "name": "Economía",
+  "cat": "other",
+  "img": "COA-econom-a-x-x-x-x.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://coahuila.gob.mx/noticias/index/atiende-gobierno-estatal-alta-demanda-en-replaqueo-y-pago-de-derechos-de-control-vehicular-03-01-25",
+  "page": "COA",
+  "picture": "/archivos/imagenes/9/9/001_FORTALECE_COAHUILA_SU_DESARROLLO_ECON_CON_CUATRO_EJES_ESTRATEYGICOS_uploaded_v1_4.jpg",
+  "likeness": 94,
+  "found": "2026-12-24"
+ },
  "COA-gobierno": {
   "state": "COA",
   "name": "Gobierno",
@@ -1767,6 +1910,19 @@
   "likeness": 92,
   "found": "2026-12-01"
  },
+ "COA-gobierno-x-x-x-x-x": {
+  "state": "COA",
+  "name": "Gobierno",
+  "cat": "other",
+  "img": "COA-gobierno-x-x-x-x-x.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://coahuila.gob.mx/noticias/index/atiende-gobierno-estatal-alta-demanda-en-replaqueo-y-pago-de-derechos-de-control-vehicular-03-01-25",
+  "page": "COA",
+  "picture": "/archivos/imagenes/8/4/CONVIVEN_EN_EL_RANCHO_DE_SANTA_CON_GRUPOS_VULNERABLES_uploaded_v1_4.jpg",
+  "likeness": 95,
+  "found": "2026-12-24"
+ },
  "COA-prenden-la-navidad-en-coahuila-con-villa": {
   "state": "COA",
   "name": "Prenden la Navidad en Coahuila con Villamagia",
@@ -1805,6 +1961,19 @@
   "picture": "/archivos/imagenes/5/2/006_COAHUILA_EL_ESTADO_DONDE_LAS_EMPRESAS_SE_SIENTEN_MAYS_SEGURAS_EN_EL_PAIYS_uploaded_v1_4.jpg",
   "likeness": 93,
   "found": "2026-11-26"
+ },
+ "COA-seguridad-p-blica-x-x": {
+  "state": "COA",
+  "name": "Seguridad pública",
+  "cat": "other",
+  "img": "COA-seguridad-p-blica-x-x.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://coahuila.gob.mx/noticias/index/atiende-gobierno-estatal-alta-demanda-en-replaqueo-y-pago-de-derechos-de-control-vehicular-03-01-25",
+  "page": "COA",
+  "picture": "/archivos/imagenes/6/1/002_COAHUILA_SE_CONSOLIDA_COMO_UNO_DE_LOS_ESTADOS_MAYS_SEGUROS_DEL_PAIYS-_SSP_uploaded_v1_4.jpg",
+  "likeness": 100,
+  "found": "2026-12-24"
  },
  "COA-transparencia": {
   "state": "COA",

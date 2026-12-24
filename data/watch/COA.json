@@ -28,15 +28,10 @@
    "alt": "10 mil mdp de inversión y mil 500 empleos de Yokohama en Coahuila: Manolo",
    "verdict": "pending:COA-econom-a-x-x"
   },
-  "/archivos/imagenes/3/7/004_BUEN_FIN_CON_SALDO_BLANCO_EN_COAHUILA_uploaded_v1_4.jpg": {
-   "src": "https://coahuila.gob.mx/archivos/imagenes/3/7/004_BUEN_FIN_CON_SALDO_BLANCO_EN_COAHUILA_uploaded_v1_4.jpg",
-   "alt": "Buen Fin con saldo blanco en Coahuila",
-   "verdict": "pending:COA-buen-fin-con-saldo-blanco-en-coahuila"
-  },
-  "/archivos/imagenes/4/6/009_PRENDEN_LA_NAVIDAD_EN_COAHUILA_CON_VILLAMAGIA_uploaded_v1_4.jpg": {
-   "src": "https://coahuila.gob.mx/archivos/imagenes/4/6/009_PRENDEN_LA_NAVIDAD_EN_COAHUILA_CON_VILLAMAGIA_uploaded_v1_4.jpg",
-   "alt": "Prenden la Navidad en Coahuila con Villamagia",
-   "verdict": "pending:COA-prenden-la-navidad-en-coahuila-con-villa"
+  "/archivos/imagenes/3/1/002_DESDE_INSPIRA_SE_IMPULSAN_PROGRAMAS_QUE_APOYAN_UNA_EDUCACIOYN_INTEGRAL_EN_TODOS_LOS_NIVELES_uploaded_v1_4.jpg": {
+   "src": "https://coahuila.gob.mx/archivos/imagenes/3/1/002_DESDE_INSPIRA_SE_IMPULSAN_PROGRAMAS_QUE_APOYAN_UNA_EDUCACIOYN_INTEGRAL_EN_TODOS_LOS_NIVELES_uploaded_v1_4.jpg",
+   "alt": "Desde Inspira se impulsan programas que apoyan una educación integral en todos los niveles",
+   "verdict": "not-a-plate"
   },
   "/archivos/imagenes/5/2/006_COAHUILA_EL_ESTADO_DONDE_LAS_EMPRESAS_SE_SIENTEN_MAYS_SEGURAS_EN_EL_PAIYS_uploaded_v1_4.jpg": {
    "src": "https://coahuila.gob.mx/archivos/imagenes/5/2/006_COAHUILA_EL_ESTADO_DONDE_LAS_EMPRESAS_SE_SIENTEN_MAYS_SEGURAS_EN_EL_PAIYS_uploaded_v1_4.jpg",
@@ -53,20 +48,25 @@
    "alt": "DIF Coahuila fortalece la prevención y atención del cáncer de mama",
    "verdict": "pending:COA-asistencia-social"
   },
+  "/archivos/imagenes/6/1/002_COAHUILA_SE_CONSOLIDA_COMO_UNO_DE_LOS_ESTADOS_MAYS_SEGUROS_DEL_PAIYS-_SSP_uploaded_v1_4.jpg": {
+   "src": "https://coahuila.gob.mx/archivos/imagenes/6/1/002_COAHUILA_SE_CONSOLIDA_COMO_UNO_DE_LOS_ESTADOS_MAYS_SEGUROS_DEL_PAIYS-_SSP_uploaded_v1_4.jpg",
+   "alt": "Coahuila se consolida como uno de los estados más seguros del país: SSP",
+   "verdict": "pending:COA-seguridad-p-blica-x-x"
+  },
+  "/archivos/imagenes/8/4/CONVIVEN_EN_EL_RANCHO_DE_SANTA_CON_GRUPOS_VULNERABLES_uploaded_v1_4.jpg": {
+   "src": "https://coahuila.gob.mx/archivos/imagenes/8/4/CONVIVEN_EN_EL_RANCHO_DE_SANTA_CON_GRUPOS_VULNERABLES_uploaded_v1_4.jpg",
+   "alt": "Conviven en el Rancho de Santa con grupos vulnerables",
+   "verdict": "pending:COA-gobierno-x-x-x-x-x"
+  },
   "/archivos/imagenes/8/7/005_DETONA_MANOLO_ENTREGA_DE_1150_ESCRITURAS_EN_TODAS_LAS_REGIONES_uploaded_v1_4.jpg": {
    "src": "https://coahuila.gob.mx/archivos/imagenes/8/7/005_DETONA_MANOLO_ENTREGA_DE_1150_ESCRITURAS_EN_TODAS_LAS_REGIONES_uploaded_v1_4.jpg",
    "alt": "Detona Manolo entrega de 1150 escrituras en todas las regiones",
    "verdict": "pending:COA-vivienda-y-ordenamiento-territorial"
   },
-  "/archivos/imagenes/9/3/001_DETONAN_MIL_200_NUEVOS_EMPLEOS_PARA_LA_LAGUNA_uploaded_v1_4.jpg": {
-   "src": "https://coahuila.gob.mx/archivos/imagenes/9/3/001_DETONAN_MIL_200_NUEVOS_EMPLEOS_PARA_LA_LAGUNA_uploaded_v1_4.jpg",
-   "alt": "Detonan mil 200 nuevos empleos para La Laguna",
-   "verdict": "pending:COA-econom-a-x-x-x"
-  },
-  "/archivos/imagenes/9/9/IMG-20261129-WA0002_uploaded_v1_4.jpg": {
-   "src": "https://coahuila.gob.mx/archivos/imagenes/9/9/IMG-20261129-WA0002_uploaded_v1_4.jpg",
-   "alt": "Frente frío número 9 provocará vientos fuertes y descenso de temperatura en Coahuila",
-   "verdict": "pending:COA-gobierno-x-x-x-x"
+  "/archivos/imagenes/9/9/001_FORTALECE_COAHUILA_SU_DESARROLLO_ECON_CON_CUATRO_EJES_ESTRATEYGICOS_uploaded_v1_4.jpg": {
+   "src": "https://coahuila.gob.mx/archivos/imagenes/9/9/001_FORTALECE_COAHUILA_SU_DESARROLLO_ECON_CON_CUATRO_EJES_ESTRATEYGICOS_uploaded_v1_4.jpg",
+   "alt": "Fortalece Coahuila su desarrollo económico con cuatro ejes estratégicos",
+   "verdict": "pending:COA-econom-a-x-x-x-x"
   },
   "/images/vm2026.png": {
    "src": "https://coahuila.gob.mx/images/vm2026.png",
@@ -74,5 +74,5 @@
    "verdict": "not-a-plate"
   }
  },
- "checked": "2026-12-01"
+ "checked": "2026-12-24"
 }
