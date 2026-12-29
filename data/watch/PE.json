@@ -2,6 +2,12 @@
  "code": "PE",
  "url": "https://www.princeedwardisland.ca/en/news/province-unveils-new-license-plates",
  "complete": true,
- "pictures": {},
- "checked": "2026-10-26"
+ "pictures": {
+  "/captcha-public/images/ss_captcha.png": {
+   "src": "https://captcha.perfdrive.com/captcha-public/images/ss_captcha.png",
+   "alt": "Captcha Page",
+   "verdict": "not-a-plate"
+  }
+ },
+ "checked": "2026-12-29"
 }

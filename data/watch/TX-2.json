@@ -148,11 +148,6 @@
    "alt": "Lee High School Midland - Discontinued",
    "verdict": "new:lee-high-school-midland"
   },
-  "/discontinued/auto.Mizzou21.png": {
-   "src": "https://cdn.myplates.com/discontinued/auto.Mizzou21.png",
-   "alt": "University of Missouri - Discontinued",
-   "verdict": "pending:TX-university-of-missouri-discontinued"
-  },
   "/discontinued/auto.NWTF.png": {
    "src": "https://cdn.myplates.com/discontinued/auto.NWTF.png",
    "alt": "National Wild Turkey Federation - Discontinued",
@@ -299,5 +294,5 @@
    "verdict": "rejected"
   }
  },
- "checked": "2026-10-29"
+ "checked": "2026-12-29"
 }
