@@ -3,7 +3,7 @@
  "name": "Alabama",
  "rated": false,
  "checked": true,
- "updated": "2026-10-25",
+ "updated": "2026-12-31",
  "about": "Alabama special-design plates. Not rated yet: every plate is worth the same. Checked against the state's plate gallery by the plate robot, Oct 2026.",
  "sources": [
   {
@@ -1061,6 +1061,15 @@
    "name": "Zeta Phi Beta Sorority",
    "cat": "other",
    "img": "zeta-phi-beta-sorority.webp"
+  },
+  {
+   "id": "standard-passenger",
+   "name": "Standard Passenger",
+   "cat": "other",
+   "img": "standard-passenger.webp",
+   "added": "2026-12-31",
+   "auto": true,
+   "source": "https://www.revenue.alabama.gov/license-plates/"
   }
  ]
 }

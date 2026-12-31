@@ -80,7 +80,7 @@
   },
   "/sites/dmv/files/inline-images/ALERT%20(4).png": {
    "src": "https://dmv.vermont.gov/sites/dmv/files/inline-images/ALERT%20(4).png",
-   "alt": "alert icon",
+   "alt": "Alert",
    "verdict": "not-a-plate"
   },
   "/sites/dmv/files/inline-images/Air%20Medal%20Truck.jpeg": {
@@ -99,5 +99,5 @@
    "verdict": "plate:pearl-harbor-survivor"
   }
  },
- "checked": "2026-10-26"
+ "checked": "2026-12-31"
 }

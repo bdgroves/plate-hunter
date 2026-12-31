@@ -13,11 +13,6 @@
    "alt": "",
    "verdict": "plate:mini-lsv"
   },
-  "/wp-content/uploads/2022/02/190802_Firefighter_tag_page-300x151.jpg": {
-   "src": "https://www.revenue.alabama.gov/wp-content/uploads/2022/02/190802_Firefighter_tag_page-300x151.jpg",
-   "alt": "",
-   "verdict": "plate:firefighter"
-  },
   "/wp-content/uploads/2022/02/190802_ForeverWild_tag_page-300x150.jpg": {
    "src": "https://www.revenue.alabama.gov/wp-content/uploads/2022/02/190802_ForeverWild_tag_page-300x150.jpg",
    "alt": "",
@@ -32,11 +27,6 @@
    "src": "https://www.revenue.alabama.gov/wp-content/uploads/2022/02/AL-Audubon-2022-passenger-300x146.jpg",
    "alt": "",
    "verdict": "plate:alabama-audubon"
-  },
-  "/wp-content/uploads/2022/02/AL-Cattlemen-2022-approved-passenger-300x147.jpg": {
-   "src": "https://www.revenue.alabama.gov/wp-content/uploads/2022/02/AL-Cattlemen-2022-approved-passenger-300x147.jpg",
-   "alt": "",
-   "verdict": "plate:alabama-cattlemen"
   },
   "/wp-content/uploads/2022/02/AL-Ducks-Unlimited-2022-300x145.jpg": {
    "src": "https://www.revenue.alabama.gov/wp-content/uploads/2022/02/AL-Ducks-Unlimited-2022-300x145.jpg",
@@ -58,20 +48,10 @@
    "alt": "",
    "verdict": "plate:alabama-forests"
   },
-  "/wp-content/uploads/2022/02/AlabamaTreasureForest_tag_page-300x150.jpg": {
-   "src": "https://www.revenue.alabama.gov/wp-content/uploads/2022/02/AlabamaTreasureForest_tag_page-300x150.jpg",
-   "alt": "",
-   "verdict": "plate:alabama-treasure-forest-association"
-  },
   "/wp-content/uploads/2022/02/Albertville-City-Schools-Foundation-image-300x151.jpg": {
    "src": "https://www.revenue.alabama.gov/wp-content/uploads/2022/02/Albertville-City-Schools-Foundation-image-300x151.jpg",
    "alt": "",
    "verdict": "plate:albertville-city-schools-foundation"
-  },
-  "/wp-content/uploads/2022/02/Apportioned-2027-scaled-1-300x152.jpg": {
-   "src": "https://www.revenue.alabama.gov/wp-content/uploads/2022/02/Apportioned-2027-scaled-1-300x152.jpg",
-   "alt": "",
-   "verdict": "not-for-cars"
   },
   "/wp-content/uploads/2022/02/BUS-300x149.jpg": {
    "src": "https://www.revenue.alabama.gov/wp-content/uploads/2022/02/BUS-300x149.jpg",
@@ -158,15 +138,20 @@
    "alt": "",
    "verdict": "plate:yard"
   },
-  "/wp-content/uploads/2022/04/2022-passenger-sample-image-300x145.jpg": {
-   "src": "https://www.revenue.alabama.gov/wp-content/uploads/2022/04/2022-passenger-sample-image-300x145.jpg",
+  "/wp-content/uploads/2022/04/Firefighter-passenger-approved-2023-300x145.jpg": {
+   "src": "https://www.revenue.alabama.gov/wp-content/uploads/2022/04/Firefighter-passenger-approved-2023-300x145.jpg",
    "alt": "",
-   "verdict": "rejected"
+   "verdict": "pending:AL-firefighter"
   },
   "/wp-content/uploads/2022/04/Fleet-2022-2027-scaled-1-300x152.jpeg": {
    "src": "https://www.revenue.alabama.gov/wp-content/uploads/2022/04/Fleet-2022-2027-scaled-1-300x152.jpeg",
    "alt": "",
    "verdict": "not-for-cars"
+  },
+  "/wp-content/uploads/2022/04/Permanent-Placards-01-01-2027-2032-300x246.png": {
+   "src": "https://www.revenue.alabama.gov/wp-content/uploads/2022/04/Permanent-Placards-01-01-2027-2032-300x246.png",
+   "alt": "",
+   "verdict": "not-a-plate"
   },
   "/wp-content/uploads/2022/12/CONSULAR-OFFICIAL-2022-zeros-300x148-1.jpg": {
    "src": "https://www.revenue.alabama.gov/wp-content/uploads/2022/12/CONSULAR-OFFICIAL-2022-zeros-300x148-1.jpg",
@@ -248,16 +233,31 @@
    "alt": "",
    "verdict": "rejected"
   },
-  "/wp-content/uploads/2025/12/Permanent-Placards-01-01-2026-300x241.png": {
-   "src": "https://www.revenue.alabama.gov/wp-content/uploads/2025/12/Permanent-Placards-01-01-2026-300x241.png",
-   "alt": "",
-   "verdict": "not-a-plate"
-  },
   "/wp-content/uploads/2025/12/Temporary-Placards-01-01-2026-300x255.png": {
    "src": "https://www.revenue.alabama.gov/wp-content/uploads/2025/12/Temporary-Placards-01-01-2026-300x255.png",
    "alt": "",
    "verdict": "not-a-plate"
+  },
+  "/wp-content/uploads/2026/12/2032-apportioned-plate-image-300x144.jpg": {
+   "src": "https://www.revenue.alabama.gov/wp-content/uploads/2026/12/2032-apportioned-plate-image-300x144.jpg",
+   "alt": "",
+   "verdict": "not-for-cars"
+  },
+  "/wp-content/uploads/2026/12/AL-Treasure-Forest-2027-Approved-pass-image-300x152.jpg": {
+   "src": "https://www.revenue.alabama.gov/wp-content/uploads/2026/12/AL-Treasure-Forest-2027-Approved-pass-image-300x152.jpg",
+   "alt": "",
+   "verdict": "pending:AL-alabama-treasure-forest-association"
+  },
+  "/wp-content/uploads/2026/12/Alabama-Cattlemen-2027-Approved-passenger-image-300x145.jpg": {
+   "src": "https://www.revenue.alabama.gov/wp-content/uploads/2026/12/Alabama-Cattlemen-2027-Approved-passenger-image-300x145.jpg",
+   "alt": "",
+   "verdict": "pending:AL-alabama-cattlemen"
+  },
+  "/wp-content/uploads/2026/12/Zeros-AL-General-Issue-Passenger-2027-300x151.jpg": {
+   "src": "https://www.revenue.alabama.gov/wp-content/uploads/2026/12/Zeros-AL-General-Issue-Passenger-2027-300x151.jpg",
+   "alt": "",
+   "verdict": "new:standard-passenger"
   }
  },
- "checked": "2026-10-26"
+ "checked": "2026-12-31"
 }

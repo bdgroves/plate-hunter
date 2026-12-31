@@ -388,6 +388,11 @@
    "alt": "Beaver Creek Wetlands",
    "verdict": "plate:beaver-creek-wetlands"
   },
+  "/img/special_plates/ohio_pride/si_blue_knights_lemc.jpg": {
+   "src": "https://www.bmv.ohio.gov/img/special_plates/ohio_pride/si_blue_knights_lemc.jpg",
+   "alt": "Blue Knights L.E.M.C.",
+   "verdict": "pending:OH-blue-knights-l-e-m-c"
+  },
   "/img/special_plates/ohio_pride/si_bottoms_up_diaper_drive.jpg": {
    "src": "https://www.bmv.ohio.gov/img/special_plates/ohio_pride/si_bottoms_up_diaper_drive.jpg",
    "alt": "Bottoms Up Diaper Drive",
@@ -1449,5 +1454,5 @@
    "verdict": "not-a-plate"
   }
  },
- "checked": "2026-11-26"
+ "checked": "2026-12-31"
 }

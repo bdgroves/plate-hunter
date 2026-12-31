@@ -1,4 +1,43 @@
 {
+ "AL-alabama-cattlemen": {
+  "state": "AL",
+  "name": "Alabama Cattlemen",
+  "cat": "other",
+  "img": "AL-alabama-cattlemen.webp",
+  "kind": "redesign",
+  "target": "alabama-cattlemen",
+  "source": "https://www.revenue.alabama.gov/license-plates/",
+  "page": "AL",
+  "picture": "/wp-content/uploads/2026/12/Alabama-Cattlemen-2027-Approved-passenger-image-300x145.jpg",
+  "likeness": 59,
+  "found": "2026-12-31"
+ },
+ "AL-alabama-treasure-forest-association": {
+  "state": "AL",
+  "name": "Alabama Treasure Forest Association",
+  "cat": "nature",
+  "img": "AL-alabama-treasure-forest-association.webp",
+  "kind": "redesign",
+  "target": "alabama-treasure-forest-association",
+  "source": "https://www.revenue.alabama.gov/license-plates/",
+  "page": "AL",
+  "picture": "/wp-content/uploads/2026/12/AL-Treasure-Forest-2027-Approved-pass-image-300x152.jpg",
+  "likeness": 62,
+  "found": "2026-12-31"
+ },
+ "AL-firefighter": {
+  "state": "AL",
+  "name": "Firefighter",
+  "cat": "firstresponder",
+  "img": "AL-firefighter.webp",
+  "kind": "redesign",
+  "target": "firefighter",
+  "source": "https://www.revenue.alabama.gov/license-plates/",
+  "page": "AL",
+  "picture": "/wp-content/uploads/2022/04/Firefighter-passenger-approved-2023-300x145.jpg",
+  "likeness": 82,
+  "found": "2026-12-31"
+ },
  "BCS-tr-mites-i-servicios": {
   "state": "BCS",
   "name": "TRÁMITES I SERVICIOS",
@@ -63,6 +102,19 @@
   "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-09/253d5c44-7d30-4665-a3ca-fea033e22303.jpeg",
   "likeness": 97,
   "found": "2026-11-02"
+ },
+ "CHH-356ceddd-8044-434e-bd62-0c45bbf121aa": {
+  "state": "CHH",
+  "name": "356Ceddd-8044-434E Bd62-0C45Bbf121Aa",
+  "cat": "other",
+  "img": "CHH-356ceddd-8044-434e-bd62-0c45bbf121aa.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-11/356ceddd-8044-434e-bd62-0c45bbf121aa.jpeg",
+  "likeness": 99,
+  "found": "2026-12-31"
  },
  "CHH-426e729c-e0b7-4bc0-a012-61d2a81cfe6e": {
   "state": "CHH",
@@ -323,6 +375,19 @@
   "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/IMG_3335.jpg",
   "likeness": 93,
   "found": "2026-11-26"
+ },
+ "CHH-img-3655": {
+  "state": "CHH",
+  "name": "Img 3655",
+  "cat": "other",
+  "img": "CHH-img-3655.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-11/IMG_3655.jpeg",
+  "likeness": 97,
+  "found": "2026-12-31"
  },
  "CHH-img-7819": {
   "state": "CHH",
@@ -766,6 +831,32 @@
   "likeness": 89,
   "found": "2026-12-29"
  },
+ "CHH-new-plate-2026-12-31": {
+  "state": "CHH",
+  "name": "New plate 2026-12-31",
+  "cat": "other",
+  "img": "CHH-new-plate-2026-12-31.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-11/R1%20%281%29.jpeg",
+  "likeness": 95,
+  "found": "2026-12-31"
+ },
+ "CHH-new-plate-2026-12-31-x": {
+  "state": "CHH",
+  "name": "New plate 2026-12-31",
+  "cat": "other",
+  "img": "CHH-new-plate-2026-12-31-x.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-11/D2%20%281%29.jpeg",
+  "likeness": 95,
+  "found": "2026-12-31"
+ },
  "CHH-nifco-1": {
   "state": "CHH",
   "name": "Nifco 1",
@@ -791,6 +882,19 @@
   "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-10/para%20bole%2022%20%281%29.jpg",
   "likeness": 99,
   "found": "2026-12-17"
+ },
+ "CHH-poli-prepa-282-29": {
+  "state": "CHH",
+  "name": "Poli Prepa %282%29",
+  "cat": "other",
+  "img": "CHH-poli-prepa-282-29.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-11/poli-prepa%20%282%29.jpeg",
+  "likeness": 93,
+  "found": "2026-12-31"
  },
  "CHH-san-judas-28-282-29": {
   "state": "CHH",
@@ -1038,6 +1142,19 @@
   "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-09/WhatsApp%20Image%202026-09-23%20at%207.55.59%20PM.jpeg",
   "likeness": 84,
   "found": "2026-11-19"
+ },
+ "CHH-whatsapp-2026-09-23-at-9-06-25-am": {
+  "state": "CHH",
+  "name": "Whatsapp 2026-09-23 At 9.06.25 Am",
+  "cat": "other",
+  "img": "CHH-whatsapp-2026-09-23-at-9-06-25-am.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://chihuahua.gob.mx/contenidos/programa-de-revalidacion-y-canje-de-placas-para-reforzar-la-seguridad-publica-en",
+  "page": "CHH",
+  "picture": "/sites/default/atach2/styles/noticia_miniatura/public/noticias/imagen-destacada/2026-11/WhatsApp%20Image%202026-09-23%20at%209.06.25%20AM.jpeg",
+  "likeness": 97,
+  "found": "2026-12-31"
  },
  "CHH-whatsapp-2026-09-24-at-12-14-47-pm-282-2": {
   "state": "CHH",
@@ -1675,6 +1792,19 @@
   "picture": "/img/congreso-feminista-convoca-a-transformar-las-condiciones-de-vida-y-trabajo-de-las-mujeres-en-mexico/uploads/1796332976617-WhatsAppImage2026-12-03at3.19.19PM.jpg",
   "likeness": 96,
   "found": "2026-12-04"
+ },
+ "CMX-metro-cdmx": {
+  "state": "CMX",
+  "name": "METRO CDMX",
+  "cat": "other",
+  "img": "CMX-metro-cdmx.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://noticiasc21.cdmx.gob.mx/noticia/cdmx-arranca-entrega-de-placas-conmemorativas-del-mundial-2026-esto-es-lo-que-debes-saber",
+  "page": "CMX-2",
+  "picture": "/img/vas-a-recibir-el-2027-fuera-de-casa-el-metro-tendra-horario-especial-en-ano-nuevo/uploads/1798507883044-HapK4dFWYAA3Kl4.jpg",
+  "likeness": 94,
+  "found": "2026-12-31"
  },
  "CMX-metrob-s-cdmx": {
   "state": "CMX",
@@ -2494,6 +2624,19 @@
   "picture": "/images/platesmain/rosemanuni.jpg",
   "likeness": 81,
   "found": "2026-11-09"
+ },
+ "OH-blue-knights-l-e-m-c": {
+  "state": "OH",
+  "name": "Blue Knights L.E.M.C",
+  "cat": "hobby",
+  "img": "OH-blue-knights-l-e-m-c.webp",
+  "kind": "new",
+  "target": null,
+  "source": "https://www.bmv.ohio.gov/vr-sp-geninfo.aspx",
+  "page": "OH",
+  "picture": "/img/special_plates/ohio_pride/si_blue_knights_lemc.jpg",
+  "likeness": 30,
+  "found": "2026-12-31"
  },
  "OH-case-western-reserve-university": {
   "state": "OH",
