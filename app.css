@@ -233,6 +233,8 @@ footer.site-footer { background:var(--ink); color:var(--stone); padding:2rem cla
 .site-footer .footer-links { display:flex; gap:1.25rem; flex-wrap:wrap; }
 .site-footer a { font-family:var(--mono); font-size:0.6rem; letter-spacing:0.1em; text-transform:uppercase; text-decoration:none; color:var(--stone); }
 .site-footer a:hover { color:var(--gold); }
+/* His name goes home and looks like a name, not a link. */
+.site-footer .footer-name a, .site-footer .footer-name a:hover { color:inherit; font:inherit; letter-spacing:inherit; text-transform:none; }
 
 @media (max-width:560px) {
   .map > text { display:none; }
